@@ -8,3 +8,5 @@ dist/
 credentials.json
 accounts.json
 .multi-gmail-mcp/
+# OAuth client file (contains client secret)
+oauth-keys.json
